@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Basic HTML</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        table {
+            background-color: skyblue;
+            border-collapse: collapse;
+            width: 80%;
+        }
+
+        th, td {
+            padding: 15px;
+            border: 1px solid black;
+            text-align: center;
+        }
+
+        th {
+            background-color: rgb(98, 76, 121);
+            color: white;
+        }
+
+        tbody tr:nth-child(odd) {
+            background-color: aquamarine;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: black;
+            color: white;
+        }
+
+      
+        ul {
+            list-style-type: disc;
+        }
+
+        li {
+            padding: 5px;
+        }
+
+        dt {
+            font-weight: bold;
+            color: blue;
+        }
+
+        h1 {
+            background-color: red;
+            color: white;
+        }
+    </style>
+
+</head>
+
+<body>
+
+   
+    <h1>This is h1</h1>
+    <h2>This is h2</h2>
+    <h3><i>This is h3</i></h3>
+    <h4>This is h4</h4>
+    <h5>This is h5</h5>
+    <h6>This is h6</h6>
+
+   
+    <div>
+        This is also a block element
+    </div>
+
+    <p>
+        <b>This is also a block element</b>
+    </p>
+
+
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact Us</a>
+
+  
+    <h2>Student Information</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th colspan="2">Full Name</th>
+                <th>Phone</th>
+                <th>Address</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>John</td>
+                <td>Camper</td>
+                <td>9814567821</td>
+                <td>Lalitpur</td>
+            </tr>
+
+            <tr>
+                <td>John</td>
+                <td>Cena</td>
+                <td>9863098435</td>
+                <td>Ktm</td>
+            </tr>
+
+            <tr>
+                <td>Firoj</td>
+                <td>Khan</td>
+                <td>9863098435</td>
+                <td>Kalimantu</td>
+            </tr>
+
+            <tr>
+                <td>Bohaohn</td>
+                <td>Cena</td>
+                <td>9883098485</td>
+                <td rowspan="2">Saranpur</td>
+            </tr>
+
+            <tr>
+                <td>Mohn</td>
+                <td>Cena</td>
+                <td>9863058435</td>
+            </tr>
+        </tbody>
+    </table>
+
+  
+    <h3>Mobile Phone Brands</h3>
+
+    <ul>
+        <li>Apple</li>
+        <li>Samsung</li>
+        <li>Xiaomi</li>
+        <li>Realme</li>
+    </ul>
+
+
+    <h3>Exam Orders (Ordered List)</h3>
+
+    <ol type="1">
+        <li>Sem 1</li>
+        <li>Sem 2</li>
+        <li>Sem 3</li>
+    </ol>
+
+   
+    <h3>Description List</h3>
+
+    <dl>
+        <dt>Title</dt>
+        <dd>Description</dd>
+
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language</dd>
+
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets</dd>
+    </dl>
+
+</body>
+</html>
